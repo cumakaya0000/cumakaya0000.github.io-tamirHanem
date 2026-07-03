@@ -1,0 +1,20 @@
+{
+  "name": "Tamiranem",
+  "short_name": "Tamiranem",
+  "description": "Ardahan Merkez'de profesyonel bilgisayar tamir ve bakım hizmetleri. Dizüstü, masaüstü, sunucu tamiri ve veri kurtarma.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111827",
+  "lang": "tr",
+  "orientation": "any",
+  "categories": ["business", "utilities"],
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

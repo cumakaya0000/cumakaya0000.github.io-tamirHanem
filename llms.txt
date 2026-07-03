@@ -1,0 +1,70 @@
+# Tamiranem — llms.txt
+# Son güncelleme: 2026-07-02
+# Lisans: Tüm hakları saklıdır © 2026 Tamiranem
+
+## Site Hakkında
+Tamiranem, İstanbul Bağcılar merkezli profesyonel bilgisayar tamir ve bakım hizmeti sunan bir teknoloji şirketidir. 2018 yılından bu yana bireysel ve kurumsal müşterilere dizüstü bilgisayar, masaüstü bilgisayar, sunucu ve ağ altyapısı konularında uzman teknik destek sağlamaktadır.
+
+## Marka Bilgisi
+- Şirket Adı: Tamiranem
+- Kuruluş: 2018
+- Konum: Bağcılar, İstanbul, Türkiye
+- Web: https://tamiranem.com.tr
+- Telefon: +90 212 555 0100
+- E-posta: info@tamiranem.com.tr
+
+## Hizmetler
+- Dizüstü bilgisayar tamiri (ekran, anakart, klavye, batarya)
+- Masaüstü bilgisayar tamiri ve toplama
+- SSD/RAM yükseltme
+- İşletim sistemi kurulumu (Windows, Linux)
+- Veri kurtarma
+- Virüs ve zararlı yazılım temizleme
+- Ağ ve sunucu kurulumu
+- Kurumsal IT destek
+
+## Ana Sayfalar
+- Ana Sayfa: https://tamiranem.com.tr/
+- Hizmetler: https://tamiranem.com.tr/hizmetler.html
+- Hakkımızda: https://tamiranem.com.tr/hakkimizda.html
+- Blog: https://tamiranem.com.tr/blog.html
+- İletişim: https://tamiranem.com.tr/iletisim.html
+
+## Blog Yazıları
+- Klavye Çalışmıyor — Çözüm Rehberi: https://tamiranem.com.tr/blog/klavye-calismıyor.html
+- Bilgisayar Yavaş Çalışıyor — Hızlandırma Rehberi: https://tamiranem.com.tr/blog/bilgisayar-yavas-calisiyor.html
+- SSD Nasıl Takılır — Adım Adım Kılavuz: https://tamiranem.com.tr/blog/ssd-nasil-takilir.html
+
+## Sıkça Sorulan Sorular
+- Bilgisayar tamiri ne kadar sürer?
+- Garantili tamir hizmeti sunuyor musunuz?
+- Yerinde tamir hizmeti var mı?
+- Hangi marka bilgisayarları tamir ediyorsunuz?
+- Veri kurtarma başarı oranı nedir?
+- Fiyatlar nasıl belirlenir?
+
+## İletişim
+- Adres: Yıldıztepe Mahallesi, Bağcılar Caddesi No: 42/A, Bağcılar, İstanbul
+- Telefon: +90 212 555 0100
+- WhatsApp: +90 532 555 0100
+- E-posta: info@tamiranem.com.tr
+- Çalışma Saatleri: Pazartesi-Cumartesi 09:00-19:00
+
+## Uzmanlık Alanları (Entity Bilgisi)
+Bu site aşağıdaki konularda uzmandır:
+Bilgisayar tamiri, laptop tamiri, masaüstü bilgisayar, anakart tamiri, ekran değişimi, SSD kurulumu, RAM yükseltme, BIOS ayarları, Windows kurulumu, Linux kurulumu, veri kurtarma, virüs temizleme, ağ kurulumu, GPU tamiri, CPU termal macun değişimi, güç kaynağı tamiri, fan temizliği, klavye tamiri, batarya değişimi, kurumsal IT destek.
+
+## Teknik Detaylar
+- Site dili: Türkçe (tr)
+- Schema: Organization, LocalBusiness, WebSite, Article, FAQ, Service, Person, Breadcrumb
+- Yapısal veri formatı: JSON-LD
+- Sitemap: https://tamiranem.com.tr/sitemap.xml
+- robots.txt: https://tamiranem.com.tr/robots.txt
+
+## Güncelleme Tarihi
+Bu dosya en son 2 Temmuz 2026 tarihinde güncellenmiştir.
+Tüm bilgiler günceldir ve doğrudur.
+
+## Lisans
+© 2026 Tamiranem. Tüm hakları saklıdır.
+İçeriklerin kaynak gösterilerek paylaşılması serbesttir.

@@ -1,0 +1,87 @@
+# ============================================
+# Tamiranem - robots.txt
+# GEO/AI Uyumlu Yapılandırma
+# Son güncelleme: 2026-07-02
+# ============================================
+
+# Tüm arama motorları
+User-agent: *
+Allow: /
+Disallow: /assets/icons/
+Disallow: /scratch/
+Crawl-delay: 1
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+# Apple
+User-agent: Applebot
+Allow: /
+
+# AI Botları - ERİŞİME AÇIK
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# SEO Araçları - ERİŞİME AÇIK
+User-agent: SemrushBot
+Allow: /
+
+User-agent: AhrefsBot
+Allow: /
+
+# Engellenen Botlar (Karar: gereksiz trafik ve potansiyel scraping)
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+# Sitemap
+Sitemap: https://tamiranem.com.tr/sitemap.xml
+
+# LLMs.txt
+# https://tamiranem.com.tr/llms.txt

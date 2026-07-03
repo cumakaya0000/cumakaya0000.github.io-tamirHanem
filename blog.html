@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Tamiranem — Bilgisayar Tamir Rehberleri</title>
+  <meta name="description" content="Bilgisayar tamiri, SSD yükseltme, veri kurtarma ve teknik sorun çözüm rehberleri. Uzman ekibimizin hazırladığı güncel teknik içerikler.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://tamiranem.com.tr/blog.html">
+  <meta name="author" content="Tamiranem">
+  <meta name="publisher" content="Tamiranem">
+
+  <!-- Hreflang -->
+  <link rel="alternate" hreflang="tr" href="https://tamiranem.com.tr/blog.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Blog | Tamiranem — Bilgisayar Tamir Rehberleri">
+  <meta property="og:description" content="Bilgisayar tamiri, SSD yükseltme, veri kurtarma ve teknik sorun çözüm rehberleri.">
+  <meta property="og:url" content="https://tamiranem.com.tr/blog.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Tamiranem">
+  <meta property="og:image" content="https://tamiranem.com.tr/assets/images/og-blog.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Blog | Tamiranem — Bilgisayar Tamir Rehberleri">
+  <meta name="twitter:description" content="Bilgisayar tamiri, SSD yükseltme, veri kurtarma ve teknik sorun çözüm rehberleri.">
+  <meta name="twitter:image" content="https://tamiranem.com.tr/assets/images/og-blog.jpg">
+
+  <!-- Favicon & Manifest -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#00d4ff">
+
+  <!-- Security -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <!-- Skip to Content -->
+  <a href="#main-content" class="skip-to-content">İçeriğe Atla</a>
+
+  <!-- Reading Progress -->
+  <div class="reading-progress" role="progressbar" aria-label="Okuma ilerlemesi"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" role="banner">
+        <div class="container">
+            <nav class="nav-container" aria-label="Ana Navigasyon">
+                <a href="index.html" class="nav-logo" aria-label="Tamiranem Ana Sayfa">
+                    <div class="nav-logo-icon">🔧</div>
+                    <div>
+                        <div class="nav-logo-name">Tamiranem</div>
+                        <div class="nav-logo-sub">Bilişim</div>
+                    </div>
+                </a>
+
+                <ul class="nav-menu" role="menubar">
+                    <li role="none"><a href="index.html" class="nav-link" role="menuitem">Ana Sayfa</a></li>
+                    <li class="nav-item" role="none">
+                        <a href="hizmetler.html" class="nav-link" role="menuitem" aria-haspopup="true">Hizmetler <span class="nav-caret">▼</span></a>
+                        <ul class="nav-dropdown" role="menu">
+                            <li role="none"><a href="hizmetler.html#laptop-tamiri" role="menuitem"><span class="icon">💻</span> Laptop Tamiri</a></li>
+                            <li role="none"><a href="hizmetler.html#masaustu-tamiri" role="menuitem"><span class="icon">🖥️</span> Masaüstü Tamiri</a></li>
+                            <li role="none"><a href="hizmetler.html#ssd-ram-yukseltme" role="menuitem"><span class="icon">⚡</span> SSD/RAM Yükseltme</a></li>
+                            <li role="none"><a href="hizmetler.html#veri-kurtarma" role="menuitem"><span class="icon">💾</span> Veri Kurtarma</a></li>
+                            <li role="none"><a href="hizmetler.html#virus-temizleme" role="menuitem"><span class="icon">🛡️</span> Virüs Temizleme</a></li>
+                            <li role="none"><a href="hizmetler.html#kurumsal-it" role="menuitem"><span class="icon">🏢</span> Kurumsal IT</a></li>
+                        </ul>
+                    </li>
+                    <li role="none"><a href="blog.html" class="nav-link active" role="menuitem">Blog</a></li>
+                    <li role="none"><a href="hakkimizda.html" class="nav-link" role="menuitem">Hakkımızda</a></li>
+                    <li role="none"><a href="iletisim.html" class="nav-link" role="menuitem">İletişim</a></li>
+                </ul>
+
+                <div class="flex-center gap-4">
+                    <button id="theme-toggle" class="btn-ghost" aria-label="Temayı Değiştir" style="width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+                        <span id="theme-icon">🌙</span>
+                    </button>
+                    <a href="iletisim.html" class="btn-nav desktop-only">Randevu Al</a>
+
+                    <button class="hamburger" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobile-menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobil Menü">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hizmetler.html">Hizmetler</a>
+    <a href="blog.html">Blog</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="iletisim.html">İletişim</a>
+    <div class="mobile-divider"></div>
+    <a href="iletisim.html" class="btn-nav">Randevu Al</a>
+  </div>
+
+  <main id="main-content">
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb" itemscope itemtype="https://schema.org/BreadcrumbList">
+            <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+              <a itemprop="item" href="index.html"><span itemprop="name">Ana Sayfa</span></a>
+              <meta itemprop="position" content="1">
+            </li>
+            <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+              <span itemprop="name">Blog</span>
+              <meta itemprop="position" content="2">
+            </li>
+          </ol>
+        </nav>
+
+        <div class="section-header" style="text-align:left;margin-bottom:0">
+          <span class="section-tag">📝 BLOG</span>
+          <h1 class="section-title">Teknik Rehberler ve <span class="gradient-text">Bilgiler</span></h1>
+          <p class="section-subtitle" style="margin:0">Bilgisayar tamiri, donanım yükseltme ve teknik sorunlarla ilgili uzman ekibimizin hazırladığı kapsamlı rehberler.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Topic Cluster -->
+    <section style="padding-top:var(--space-8)">
+      <div class="container">
+        <div class="topic-cluster reveal">
+          <div class="cluster-title">Konu Kümeleri</div>
+          <div class="cluster-links">
+            <a href="hizmetler.html#laptop-tamiri" class="cluster-link">Laptop Tamiri</a>
+            <a href="hizmetler.html#masaustu-tamiri" class="cluster-link">Masaüstü Tamiri</a>
+            <a href="hizmetler.html#ssd-ram-yukseltme" class="cluster-link">SSD Yükseltme</a>
+            <a href="hizmetler.html#veri-kurtarma" class="cluster-link">Veri Kurtarma</a>
+            <a href="hizmetler.html#virus-temizleme" class="cluster-link">Virüs Temizleme</a>
+            <a href="blog/klavye-calismıyor.html" class="cluster-link">Klavye Sorunları</a>
+            <span class="cluster-link">Windows Kurulumu</span>
+            <span class="cluster-link">BIOS Ayarları</span>
+            <span class="cluster-link">RAM Yükseltme</span>
+            <span class="cluster-link">Termal Macun</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Articles -->
+    <section aria-label="Blog Yazıları">
+      <div class="container">
+
+        <!-- Article 1 -->
+        <article class="blog-card reveal stagger-1" style="display:grid;grid-template-columns:350px 1fr;gap:var(--space-8);margin-bottom:var(--space-8)">
+          <div class="blog-card-img" style="border-radius:var(--radius-xl);overflow:hidden">
+            <div style="background:linear-gradient(135deg,#0f1629,#1a2744);display:flex;align-items:center;justify-content:center;font-size:4rem;aspect-ratio:16/10;border-radius:var(--radius-xl)">⌨️</div>
+            <span class="blog-card-cat">Sorun Giderme</span>
+          </div>
+          <div class="blog-card-body" style="padding:0;justify-content:center">
+            <div class="blog-card-meta">
+              <span class="article-meta-item">✍️ <a href="hakkimizda.html">Emre Cumakaya</a></span>
+              <time datetime="2026-07-01">1 Temmuz 2026</time>
+              <span>📖 8 dk okuma</span>
+              <span class="badge badge-success">Güncel</span>
+            </div>
+            <h2 class="blog-card-title" style="font-size:var(--text-2xl)">
+              <a href="blog/klavye-calismıyor.html" style="color:inherit;text-decoration:none">Klavye Çalışmıyor — Adım Adım Çözüm Rehberi</a>
+            </h2>
+            <p class="blog-card-excerpt">Klavyenin çalışmamasının en yaygın nedeni sürücü hatası, bağlantı sorunu veya donanım arızasıdır. Bu rehberde dizüstü ve masaüstü bilgisayarlarda klavye sorunlarını adım adım nasıl çözeceğinizi öğrenin.</p>
+            <div class="blog-card-tags">
+              <span class="tag">Klavye</span>
+              <span class="tag">Sürücü</span>
+              <span class="tag">Donanım</span>
+              <span class="tag">Windows</span>
+              <span class="tag">Laptop</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="blog-card reveal stagger-2" style="display:grid;grid-template-columns:350px 1fr;gap:var(--space-8);margin-bottom:var(--space-8)">
+          <div class="blog-card-img" style="border-radius:var(--radius-xl);overflow:hidden">
+            <div style="background:linear-gradient(135deg,#0f1629,#1a2744);display:flex;align-items:center;justify-content:center;font-size:4rem;aspect-ratio:16/10;border-radius:var(--radius-xl)">🐌</div>
+            <span class="blog-card-cat">Performans</span>
+          </div>
+          <div class="blog-card-body" style="padding:0;justify-content:center">
+            <div class="blog-card-meta">
+              <span class="article-meta-item">✍️ <a href="hakkimizda.html">Ayşe Yılmaz</a></span>
+              <time datetime="2026-06-25">25 Haziran 2026</time>
+              <span>📖 10 dk okuma</span>
+              <span class="badge badge-success">Güncel</span>
+            </div>
+            <h2 class="blog-card-title" style="font-size:var(--text-2xl)">
+              <a href="blog/bilgisayar-yavas-calisiyor.html" style="color:inherit;text-decoration:none">Bilgisayar Yavaş Çalışıyor — 2026 Hızlandırma Rehberi</a>
+            </h2>
+            <p class="blog-card-excerpt">Bilgisayarınızın yavaşlamasının temel nedenleri yetersiz RAM, dolu disk alanı, arka plan uygulamaları ve zararlı yazılımlardır. SSD yükseltme, RAM artırma ve sistem optimizasyonu ile bilgisayarınızı hızlandırın.</p>
+            <div class="blog-card-tags">
+              <span class="tag">Performans</span>
+              <span class="tag">SSD</span>
+              <span class="tag">RAM</span>
+              <span class="tag">Optimizasyon</span>
+              <span class="tag">Windows 11</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="blog-card reveal stagger-3" style="display:grid;grid-template-columns:350px 1fr;gap:var(--space-8);margin-bottom:var(--space-8)">
+          <div class="blog-card-img" style="border-radius:var(--radius-xl);overflow:hidden">
+            <div style="background:linear-gradient(135deg,#0f1629,#1a2744);display:flex;align-items:center;justify-content:center;font-size:4rem;aspect-ratio:16/10;border-radius:var(--radius-xl)">💽</div>
+            <span class="blog-card-cat">Donanım</span>
+          </div>
+          <div class="blog-card-body" style="padding:0;justify-content:center">
+            <div class="blog-card-meta">
+              <span class="article-meta-item">✍️ <a href="hakkimizda.html">Mehmet Demir</a></span>
+              <time datetime="2026-06-18">18 Haziran 2026</time>
+              <span>📖 12 dk okuma</span>
+              <span class="badge badge-success">Güncel</span>
+            </div>
+            <h2 class="blog-card-title" style="font-size:var(--text-2xl)">
+              <a href="blog/ssd-nasil-takilir.html" style="color:inherit;text-decoration:none">SSD Nasıl Takılır — Adım Adım Kılavuz (NVMe & SATA)</a>
+            </h2>
+            <p class="blog-card-excerpt">SSD yükseltme, bilgisayarınızı hızlandırmanın en etkili yoludur. Bu kılavuzda NVMe ve SATA SSD takma işlemini, BIOS ayarlarını ve Windows kurulumunu adım adım anlatıyoruz.</p>
+            <div class="blog-card-tags">
+              <span class="tag">SSD</span>
+              <span class="tag">NVMe</span>
+              <span class="tag">SATA</span>
+              <span class="tag">BIOS</span>
+              <span class="tag">Donanım</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 4 - Summary Card -->
+        <article class="blog-card reveal stagger-4" style="display:grid;grid-template-columns:350px 1fr;gap:var(--space-8);margin-bottom:var(--space-8)">
+          <div class="blog-card-img" style="border-radius:var(--radius-xl);overflow:hidden">
+            <div style="background:linear-gradient(135deg,#0f1629,#1a2744);display:flex;align-items:center;justify-content:center;font-size:4rem;aspect-ratio:16/10;border-radius:var(--radius-xl)">🛡️</div>
+            <span class="blog-card-cat">Güvenlik</span>
+          </div>
+          <div class="blog-card-body" style="padding:0;justify-content:center">
+            <div class="blog-card-meta">
+              <span class="article-meta-item">✍️ <a href="hakkimizda.html">Emre Cumakaya</a></span>
+              <time datetime="2026-06-10">10 Haziran 2026</time>
+              <span>📖 7 dk okuma</span>
+              <span class="badge badge-success">Güncel</span>
+            </div>
+            <h2 class="blog-card-title" style="font-size:var(--text-2xl)">
+              <a href="#" style="color:inherit;text-decoration:none">Bilgisayarınızı Virüslerden Koruma Rehberi 2026</a>
+            </h2>
+            <p class="blog-card-excerpt">Ransomware, phishing ve zararlı yazılımlara karşı bilgisayarınızı korumanın en etkili yolları. Güvenlik yazılımı seçimi, güvenli internet kullanımı ve yedekleme stratejileri.</p>
+            <div class="blog-card-tags">
+              <span class="tag">Güvenlik</span>
+              <span class="tag">Virüs</span>
+              <span class="tag">Ransomware</span>
+              <span class="tag">Firewall</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Article 5 -->
+        <article class="blog-card reveal stagger-5" style="display:grid;grid-template-columns:350px 1fr;gap:var(--space-8);margin-bottom:var(--space-8)">
+          <div class="blog-card-img" style="border-radius:var(--radius-xl);overflow:hidden">
+            <div style="background:linear-gradient(135deg,#0f1629,#1a2744);display:flex;align-items:center;justify-content:center;font-size:4rem;aspect-ratio:16/10;border-radius:var(--radius-xl)">🌡️</div>
+            <span class="blog-card-cat">Bakım</span>
+          </div>
+          <div class="blog-card-body" style="padding:0;justify-content:center">
+            <div class="blog-card-meta">
+              <span class="article-meta-item">✍️ <a href="hakkimizda.html">Ayşe Yılmaz</a></span>
+              <time datetime="2026-06-02">2 Haziran 2026</time>
+              <span>📖 6 dk okuma</span>
+              <span class="badge badge-success">Güncel</span>
+            </div>
+            <h2 class="blog-card-title" style="font-size:var(--text-2xl)">
+              <a href="#" style="color:inherit;text-decoration:none">Bilgisayar Aşırı Isınıyor — Termal Macun ve Fan Bakım Rehberi</a>
+            </h2>
+            <p class="blog-card-excerpt">Bilgisayarınız aşırı ısınıyorsa performans kaybı ve donanım hasarı riski taşıyorsunuz. Termal macun değişimi, fan temizliği ve soğutma çözümleri ile CPU ve GPU sıcaklıklarını düşürün.</p>
+            <div class="blog-card-tags">
+              <span class="tag">Isınma</span>
+              <span class="tag">Termal Macun</span>
+              <span class="tag">CPU</span>
+              <span class="tag">GPU</span>
+              <span class="tag">Fan</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Categories / HTML Sitemap -->
+    <section aria-label="Kategoriler">
+      <div class="container">
+        <div class="grid-3 reveal">
+          <div class="card">
+            <h3 style="font-size:var(--text-lg);margin-bottom:var(--space-4)">🔧 Sorun Giderme</h3>
+            <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:var(--space-2)">
+              <li><a href="blog/klavye-calismıyor.html" style="font-size:var(--text-sm)">Klavye Çalışmıyor</a></li>
+              <li><a href="#" style="font-size:var(--text-sm);color:var(--color-text-muted)">Ekran Karardı</a></li>
+              <li><a href="#" style="font-size:var(--text-sm);color:var(--color-text-muted)">Açılmıyor</a></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 style="font-size:var(--text-lg);margin-bottom:var(--space-4)">⚡ Performans</h3>
+            <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:var(--space-2)">
+              <li><a href="blog/bilgisayar-yavas-calisiyor.html" style="font-size:var(--text-sm)">Yavaş Çalışıyor</a></li>
+              <li><a href="blog/ssd-nasil-takilir.html" style="font-size:var(--text-sm)">SSD Nasıl Takılır</a></li>
+              <li><a href="#" style="font-size:var(--text-sm);color:var(--color-text-muted)">RAM Yükseltme</a></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3 style="font-size:var(--text-lg);margin-bottom:var(--space-4)">🛡️ Güvenlik</h3>
+            <ul style="list-style:none;padding:0;display:flex;flex-direction:column;gap:var(--space-2)">
+              <li><a href="#" style="font-size:var(--text-sm);color:var(--color-text-muted)">Virüs Temizleme</a></li>
+              <li><a href="#" style="font-size:var(--text-sm);color:var(--color-text-muted)">Ransomware Koruması</a></li>
+              <li><a href="#" style="font-size:var(--text-sm);color:var(--color-text-muted)">Yedekleme Rehberi</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section aria-label="İletişim">
+      <div class="container">
+        <div class="highlight-box text-center reveal">
+          <h2 style="margin-bottom:var(--space-4)">Teknik Desteğe mi İhtiyacınız Var?</h2>
+          <p class="text-muted" style="margin-bottom:var(--space-6)">Rehberlerimiz sorununuzu çözmediyse uzman ekibimiz size yardımcı olsun. Ücretsiz teşhis için hemen arayın.</p>
+          <div class="flex-center gap-4" style="flex-wrap:wrap">
+            <a href="tel:+902125550100" class="btn btn-primary btn-lg">📞 Hemen Arayın</a>
+            <a href="iletisim.html" class="btn btn-secondary btn-lg">Online Randevu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Footer Column 1: Brand Info -->
+                <div class="footer-col footer-brand">
+                    <a href="index.html" class="footer-logo" aria-label="Tamiranem Ana Sayfa">
+                        <span class="logo-icon">🔧</span>
+                        <span class="logo-text">Tamiranem <span class="logo-accent">Bilişim</span></span>
+                    </a>
+                    <p class="footer-desc">2018'den bu yana Ardahan'da profesyonel bilgisayar tamir ve teknik servis hizmeti sunuyoruz. Güvenilir, hızlı ve garantili çözümler için bize ulaşın.</p>
+                    <div class="footer-socials">
+                        <a href="https://facebook.com/tamiranembilisim" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Facebook sayfamız">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="https://instagram.com/tamiranembilisim" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram sayfamız">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                        </a>
+                        <a href="https://twitter.com/tamiranembilisim" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter sayfamız">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="https://www.youtube.com/@tamiranembilisim" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="YouTube kanalımız">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Column 2: Hizmetler -->
+                <div class="footer-col">
+                    <h3 class="footer-col-title">Hizmetler</h3>
+                    <ul class="footer-links">
+                        <li><a href="hizmetler.html#laptop-tamiri" class="footer-link">Laptop Tamiri</a></li>
+                        <li><a href="hizmetler.html#masaustu-tamiri" class="footer-link">Masaüstü Tamiri</a></li>
+                        <li><a href="hizmetler.html#ssd-ram-yukseltme" class="footer-link">SSD/RAM Yükseltme</a></li>
+                        <li><a href="hizmetler.html#veri-kurtarma" class="footer-link">Veri Kurtarma</a></li>
+                        <li><a href="hizmetler.html#virus-temizleme" class="footer-link">Virüs Temizleme</a></li>
+                        <li><a href="hizmetler.html#kurumsal-it" class="footer-link">Kurumsal IT Destek</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Column 3: İletişim & Yerel SEO -->
+                <div class="footer-col">
+                    <h3 class="footer-col-title">İletişim & Konum</h3>
+                    <address class="footer-address" style="margin-bottom:var(--space-2)">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        Kaptanpaşa Mah. Kongre Cad. No: 42/A, Ardahan
+                    </address>
+                    
+                    <ul class="footer-links" style="margin-bottom:var(--space-4)">
+                        <li><a href="https://maps.google.com/..." class="footer-link" target="_blank" rel="noopener noreferrer">📍 Yol Tarifi Al (Google Maps)</a></li>
+                        <li><a href="https://g.page/..." class="footer-link" target="_blank" rel="noopener noreferrer">⭐ Google Business Profilimiz</a></li>
+                    </ul>
+
+                    <p style="font-size:var(--text-sm); color:var(--color-text-muted); margin-bottom:var(--space-2)">
+                        <strong>Çalışma Saatleri:</strong><br>
+                        Pzt - Cmt: 09:00 - 19:00 (Pazar Kapalı)
+                    </p>
+
+                    <p style="font-size:var(--text-sm); color:var(--color-text-muted);">
+                        <strong>Hizmet Bölgelerimiz:</strong><br>
+                        Ardahan Merkez, Çıldır, Damal, Göle, Hanak, Posof
+                    </p>
+                </div>
+
+                <!-- Footer Column 4: Şirket & Yasal -->
+                <div class="footer-col">
+                    <h3 class="footer-col-title">Hızlı Bağlantılar</h3>
+                    <ul class="footer-links">
+                        <li><a href="hakkimizda.html" class="footer-link">Hakkımızda</a></li>
+                        <li><a href="blog.html" class="footer-link">Blog & Rehberler</a></li>
+                        <li><a href="iletisim.html" class="footer-link">İletişim & Randevu</a></li>
+                        <li><a href="gizlilik-politikasi.html" class="footer-link">Gizlilik Politikası</a></li>
+                        <li><a href="kullanim-sartlari.html" class="footer-link">Kullanım Şartları</a></li>
+                        <li><a href="cerez-politikasi.html" class="footer-link">Çerez Politikası</a></li>
+                        <li><a href="kvkk.html" class="footer-link">KVKK Aydınlatma Metni</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2026 Tamiranem. Tüm hakları saklıdır.</p>
+                <div class="footer-bottom-links">
+                    <a href="gizlilik-politikasi.html" class="footer-bottom-link">Gizlilik</a>
+                    <a href="kullanim-sartlari.html" class="footer-bottom-link">Şartlar</a>
+                    <a href="cerez-politikasi.html" class="footer-bottom-link">Çerezler</a>
+                    <a href="kvkk.html" class="footer-bottom-link">KVKK</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+  <!-- Cookie Banner -->
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Çerez bildirimi">
+    <div class="cookie-title">🍪 Çerez Bildirimi</div>
+    <p class="cookie-text">Web sitemizde deneyiminizi iyileştirmek için çerezler kullanıyoruz. <a href="cerez-politikasi.html">Çerez Politikamızı</a> inceleyebilirsiniz.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-primary btn-sm" id="cookie-accept">Kabul Et</button>
+      <button class="btn btn-ghost btn-sm" id="cookie-reject">Sadece Gerekli</button>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="btn btn-primary" aria-label="Sayfanın başına dön" style="position:fixed;bottom:var(--space-6);right:var(--space-6);width:48px;height:48px;border-radius:50%;padding:0;opacity:0;pointer-events:none;transition:opacity var(--transition-base);z-index:var(--z-toast)">↑</button>
+
+  <!-- JSON-LD Schemas -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Blog | Tamiranem",
+    "description": "Bilgisayar tamiri, SSD yükseltme, veri kurtarma ve teknik sorun çözüm rehberleri.",
+    "url": "https://tamiranem.com.tr/blog.html",
+    "inLanguage": "tr",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Tamiranem",
+      "url": "https://tamiranem.com.tr"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tamiranem",
+      "url": "https://tamiranem.com.tr"
+    },
+    "mainEntity": {
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://tamiranem.com.tr/blog/klavye-calismıyor.html",
+          "name": "Klavye Çalışmıyor — Adım Adım Çözüm Rehberi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://tamiranem.com.tr/blog/bilgisayar-yavas-calisiyor.html",
+          "name": "Bilgisayar Yavaş Çalışıyor — 2026 Hızlandırma Rehberi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://tamiranem.com.tr/blog/ssd-nasil-takilir.html",
+          "name": "SSD Nasıl Takılır — Adım Adım Kılavuz"
+        }
+      ]
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://tamiranem.com.tr/"},
+      {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://tamiranem.com.tr/blog.html"}
+    ]
+  }
+  </script>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+  <script src="js/lazyload.js" defer></script>
+
+  <!-- Floating Contact Widget -->
+  <div class="floating-contact" id="floating-contact" role="region" aria-label="Hızlı İletişim">
+      <button class="floating-btn" id="floating-toggle" aria-label="İletişim Seçeneklerini Aç/Kapat" aria-haspopup="true" aria-expanded="false">💬</button>
+      <div class="floating-menu" id="floating-menu" role="menu">
+          <a href="https://wa.me/905325550100" class="floating-sub-btn wa" role="menuitem" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ile yazın">💬</a>
+          <a href="tel:+902125550100" class="floating-sub-btn phone" role="menuitem" aria-label="Hemen arayın">📞</a>
+          <a href="iletisim.html" class="floating-sub-btn" role="menuitem" aria-label="Randevu alın">📅</a>
+      </div>
+  </div>
+
+</body>
+</html>
